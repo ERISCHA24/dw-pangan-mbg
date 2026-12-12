@@ -1,0 +1,10 @@
+# Skrip shell harus berakhiran baris LF (Linux) walaupun disimpan di Windows
+*.sh   text eol=lf
+*.sql  text eol=lf
+*.py   text eol=lf
+*.yml  text eol=lf
+Dockerfile text eol=lf
+.env.example text eol=lf
+*.xlsx binary
+*.toml text eol=lf
+*.csv.gz binary

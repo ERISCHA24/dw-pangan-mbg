@@ -1,0 +1,12 @@
+Jalur cepat (tanpa ETL) - hanya untuk mengecek isi data dengan cepat.
+
+1. dw_harga_pangan_pihps.sql      : file SQL PIHPS milik Anda (letakkan di folder ini).
+2. dw_data_pendukung_scraping.sql : data pendukung (SPPG, acuan harga, kode wilayah) + view mart.
+
+Jalankan dari Terminal Laragon, di folder proyek, ke database KOSONG lain (dw_cek), bukan ke dw_pangan:
+  psql -U postgres -h 127.0.0.1 -c "CREATE DATABASE dw_cek"
+  psql -U postgres -h 127.0.0.1 -d dw_cek -f jalur_cepat/dw_harga_pangan_pihps.sql
+  psql -U postgres -h 127.0.0.1 -d dw_cek -f jalur_cepat/dw_data_pendukung_scraping.sql
+  psql -U postgres -h 127.0.0.1 -d dw_cek -c "SELECT COUNT(*), SUM(harga_rp) FROM fact_harga_pangan"
+Hasil harus 47414 | 2129678100, sama dengan hasil ETL. Setelah selesai:
+  psql -U postgres -h 127.0.0.1 -c "DROP DATABASE dw_cek"

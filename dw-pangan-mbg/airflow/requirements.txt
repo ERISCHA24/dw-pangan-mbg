@@ -1,0 +1,4 @@
+# Pustaka tambahan untuk ETL (psycopg2 dan requests sudah ada di image Airflow)
+openpyxl==3.1.5
+# boto3: pustaka S3 untuk mengunggah ke Silo
+boto3>=1.34

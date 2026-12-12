@@ -1,0 +1,34 @@
+# Tema dashboard Streamlit DW-PANGAN-MBG: perpaduan hijau + font Times New Roman.
+# File ini dibaca otomatis bila `streamlit run dashboard/app.py` dijalankan dari folder proyek
+# (dan oleh Streamlit Community Cloud, karena letaknya di akar repositori).
+
+[theme]
+base = "light"
+primaryColor = "#2D6A4F"              # tombol, slider, tab aktif
+backgroundColor = "#F4FAF5"           # latar halaman (hijau sangat muda)
+secondaryBackgroundColor = "#E3F1E6"  # latar kotak isian & widget
+textColor = "#0B3D2E"                 # teks (hijau hutan)
+linkColor = "#1B4332"
+borderColor = "#B7DFC3"
+showWidgetBorder = true
+baseRadius = "medium"
+font = "'Times New Roman', Times, 'Liberation Serif', serif"
+headingFont = "'Times New Roman', Times, 'Liberation Serif', serif"
+codeFont = "'Times New Roman', Times, 'Liberation Serif', serif"
+chartCategoricalColors = ["#1B4332", "#52B788", "#6A994E", "#95D5B2", "#1E6F5C", "#A7C957", "#2D6A4F", "#386641", "#74C69D", "#0B3D2E"]
+
+[theme.sidebar]
+backgroundColor = "#0B3D2E"
+secondaryBackgroundColor = "#1B4332"
+textColor = "#E9F5EC"
+primaryColor = "#95D5B2"
+borderColor = "#2D6A4F"
+
+[server]
+headless = true
+
+[client]
+toolbarMode = "auto"           # menu pengembang hanya tampil di localhost
+
+[browser]
+gatherUsageStats = false
